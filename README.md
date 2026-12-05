@@ -36,6 +36,7 @@ I'm a Computer Science student at L.N. Gumilyov Eurasian National University in 
 | 🎓 **[EducationCenter — Orda Education](https://github.com/NurekeeKZ/EducationCenter)** | EdTech SaaS platform for education center management: scheduling, attendance, homework, tests, grading and teacher payroll. | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Docker |
 | 🧭 **[StudyPath](https://github.com/Mishiro/StudyPath)** | Personalized learning paths, assessments, lessons, quizzes and goal-based planning. Team project — **Wevas Team**. | EdTech, Team Development |
 | 🔎 **[Bloody Trail](https://github.com/NurekeeKZ/bloody-trail)** | AI-powered 2D detective game with branching stories, investigation, QTE and a voice-assisted companion. | Python, Pygame, AI |
+| 🌱 **[Renewable Energy Development](https://github.com/NurekeeKZ/enewable-energy-development)** | Comparative analysis of renewable energy development in Kazakhstan and worldwide, with data processing, machine learning, interactive dashboards and database experiments. | Python, Power BI, Power Query, Excel, NoSQL |
 | ⚙️ **[praktika](https://github.com/NurekeeKZ/praktika)** | Backend development practice, concurrency, CRUD operations and error handling. | Go, REST API, Postman |
 | ⚙️ **[newpratic-e](https://github.com/NurekeeKZ/newpratic-e)** | Go backend development and API testing practice. | Go, REST API, Git |
 
