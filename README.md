@@ -48,7 +48,7 @@ I'm a Computer Science student at L.N. Gumilyov Eurasian National University in 
 
 | Event / Institution | Achievement | Year |
 | :--- | :--- | :--- |
-| **ITFEST 2026** | 🏆 Finalist | 2026 |
+| **ITFEST 2026 Co-Pilot** | 🏆 Finalist | 2026 |
 | **Nazarbayev University (NU)** | 🎓 Admitted to Nazarbayev University and successfully completed the Foundation Year Program (NUFYP). | — |
 
 ## 🛠️ Tech stack
