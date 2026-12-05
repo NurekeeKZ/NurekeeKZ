@@ -1,6 +1,11 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=220&section=header&text=Nursultan%20Ikhsanov&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Kazakhstan&descAlignY=60" alt="Nursultan Ikhsanov" />
-  <a href="https://github.com/NurekeeKZ"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Go+Backend+Developer;Frontend+Development;AI+%26+Data+Analytics;Always+learning.+Always+building." alt="Development interests" /></a>
+  <h3>Go Backend Development · Frontend Development · AI &amp; Data Analytics</h3>
+  <p>
+    <img src="https://img.shields.io/badge/Go%20Backend-0891B2?style=for-the-badge&logo=go&logoColor=white" alt="Go Backend" />
+    <img src="https://img.shields.io/badge/Frontend-164E63?style=for-the-badge&logo=typescript&logoColor=white" alt="Frontend" />
+    <img src="https://img.shields.io/badge/AI%20%26%20Data%20Analytics-0E7490?style=for-the-badge&logo=pytorch&logoColor=white" alt="AI and Data Analytics" />
+  </p>
   <p>
     <img src="https://img.shields.io/badge/Location-Astana%2C%20Kazakhstan-0891B2?style=flat-square" alt="Location" />
     <img src="https://img.shields.io/badge/Focus-Software%20Engineering-0D1117?style=flat-square" alt="Focus" />
@@ -26,26 +31,27 @@ I'm a Computer Science student at L.N. Gumilyov Eurasian National University in 
 
 ## 🚀 Featured projects
 
-| Project | Description | Stack |
+| Project | Description | Technologies |
 | :--- | :--- | :--- |
-| 🎓 **[StudyPath](https://github.com/mishiirro/StudyPath)** | EdTech platform featuring personalized learning paths, knowledge assessment, interactive lessons and goal-based study planning. Developed by Wellest Team. | EdTech · AI · Web |
-| [**Bloody Trail**](https://github.com/NurekeeKZ/bloody-trail) | 2D detective game with branching narratives, clues, QTE mechanics and a voice-assisted companion. | Python · Pygame · AI |
-| [**Praktika**](https://github.com/NurekeeKZ/praktika) | Backend development practice and Go programming exercises. | Go |
-| [**Newpratic-e**](https://github.com/NurekeeKZ/newpratic-e) | Go development practice repository. | Go |
-| **Educational Center App** | EdTech mobile app project for attendance, courses and student progress. | Android · UI/UX |
-| **Data Analytics & ML** | Academic projects involving regression, clustering, neural networks and dashboards. | Python · PyTorch · Power BI |
+| 🎓 **[EducationCenter — Orda Education](https://github.com/NurekeeKZ/EducationCenter)** | EdTech SaaS platform for education center management: scheduling, attendance, homework, tests, grading and teacher payroll. | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Docker |
+| 🧭 **[StudyPath](https://github.com/Mishiro/StudyPath)** | Personalized learning paths, assessments, lessons, quizzes and goal-based planning. Team project — **Wevas Team**. | EdTech, Team Development |
+| 🔎 **[Bloody Trail](https://github.com/NurekeeKZ/bloody-trail)** | AI-powered 2D detective game with branching stories, investigation, QTE and a voice-assisted companion. | Python, Pygame, AI |
+| ⚙️ **[praktika](https://github.com/NurekeeKZ/praktika)** | Backend development practice, concurrency, CRUD operations and error handling. | Go, REST API, Postman |
+| ⚙️ **[newpratic-e](https://github.com/NurekeeKZ/newpratic-e)** | Go backend development and API testing practice. | Go, REST API, Git |
 
-> Explore all my public repositories [here](https://github.com/NurekeeKZ?tab=repositories).
+**Data Analytics & ML** — academic projects in regression, clustering, neural networks and interactive dashboards using Python, PyTorch and Power BI.
+
+<p align="center"><a href="https://github.com/NurekeeKZ?tab=repositories"><img src="https://img.shields.io/badge/Explore%20all%20repositories-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" /></a></p>
 
 ## 🛠️ Tech stack
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=go,python,js,html,css&theme=dark" alt="Go, Python, JavaScript, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=go,python,js,ts,html,css&theme=dark" alt="Go, Python, JavaScript, TypeScript, HTML, CSS" />
 
-**Backend, databases & mobile**
+**Web, backend, databases & mobile**
 
-<img src="https://skillicons.dev/icons?i=postgres,androidstudio,postman&theme=dark" alt="PostgreSQL, Android Studio, Postman" />
+<img src="https://skillicons.dev/icons?i=nextjs,tailwind,postgres,prisma,docker,androidstudio,postman&theme=dark" alt="Next.js, Tailwind CSS, PostgreSQL, Prisma, Docker, Android Studio, Postman" />
 
 **AI & data analytics**
 
