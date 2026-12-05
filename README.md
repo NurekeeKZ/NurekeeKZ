@@ -28,7 +28,7 @@ I'm a Computer Science student at L.N. Gumilyov Eurasian National University in 
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| 🎓 **[StudyPath](https://github.com/Mishiro/StudyPath)** | EdTech platform featuring personalized learning paths, knowledge assessment, interactive lessons and goal-based study planning. Developed by Wevas Team. | EdTech · AI · Web |
+| 🎓 **[StudyPath](https://github.com/mishiirro/StudyPath)** | EdTech platform featuring personalized learning paths, knowledge assessment, interactive lessons and goal-based study planning. Developed by Wellest Team. | EdTech · AI · Web |
 | [**Bloody Trail**](https://github.com/NurekeeKZ/bloody-trail) | 2D detective game with branching narratives, clues, QTE mechanics and a voice-assisted companion. | Python · Pygame · AI |
 | [**Praktika**](https://github.com/NurekeeKZ/praktika) | Backend development practice and Go programming exercises. | Go |
 | [**Newpratic-e**](https://github.com/NurekeeKZ/newpratic-e) | Go development practice repository. | Go |
