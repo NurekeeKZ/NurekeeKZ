@@ -44,6 +44,13 @@ I'm a Computer Science student at L.N. Gumilyov Eurasian National University in 
 
 <p align="center"><a href="https://github.com/NurekeeKZ?tab=repositories"><img src="https://img.shields.io/badge/Explore%20all%20repositories-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" /></a></p>
 
+## 🏆 Achievements
+
+| Event / Institution | Achievement | Year |
+| :--- | :--- | :--- |
+| **ITFEST 2026** | 🏆 Finalist | 2026 |
+| **Nazarbayev University (NU)** | 🎓 Admitted to Nazarbayev University and successfully completed the Foundation Year Program (NUFYP). | — |
+
 ## 🛠️ Tech stack
 
 **Languages**
